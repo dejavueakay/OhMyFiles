@@ -10,7 +10,7 @@
     "command-line-args": "^5.1.1",
     "filewatcher": "^3.0.1",
     "log-to-file": "^2.0.2",
-    "recursive-readdir": "^2.2.2",
+    "recursive-readdir": "^2.2.3",
     "rsync": "^0.6.1"
   }
 }
